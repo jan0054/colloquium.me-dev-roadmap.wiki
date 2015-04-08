@@ -1,1 +1,1 @@
-iOS app development updates are posted here
+iOS app updates and info are posted here
