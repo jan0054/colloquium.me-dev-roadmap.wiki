@@ -70,10 +70,12 @@ Words(Array:string) <br>
 *Name(string) <br>
 *File(file) <br>
 *Uploader(string) <br>
+*Event(pointer:Event) <br><br>
 
 ### Location <br>
 *Name(string) <br>
 *Capacity(number) <br>
+*Event(pointer:Event) <br><br>
 
 ### Session <br>
 *Name(string) <br>
@@ -81,7 +83,8 @@ Location(pointer:Location) <br>
 Author(pointer:Person) <br>
 Attachments(relation:Attachment) <br>
 *start_time(date) <br>
-*end_time(date) <br><br>
+*end_time(date) <br>
+*Event(pointer:Event) <br><br>
 
 ### Talk <br>
 *Name(string) <br>
@@ -92,4 +95,20 @@ Attachments(relation:Attachment) <br>
 *Location(pointer:Location) <br>
 *start_time(date) <br>
 *end_time(date) <br>
-Session(pointer:Session) <br><br>
+Session(pointer:Session) <br>
+*Event(pointer:Event) <br><br>
+
+### Poster <br>
+*Name(string) <br>
+*Content(string) <br>
+*Author(pointer:Person) <br>
+*Location(pointer:Location) <br>
+Session(pointer:Session) <br>
+*Event(pointer:Event) <br><br>
+
+### Event <br>
+*Name(string) <br>
+start_time(date) <br>
+end_time(date) <br>
+*organizer(string) <br>
+admin(pointer:User) <br><br>
