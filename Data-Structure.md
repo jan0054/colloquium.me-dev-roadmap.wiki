@@ -79,8 +79,9 @@ Words(Array:string) <br>
 *Name(string) <br>
 Location(pointer:Location) <br>
 Author(pointer:Person) <br>
-Attachments(relation:Attachment) <br><br>
-
+Attachments(relation:Attachment) <br>
+*start_time(date) <br>
+*end_time(date) <br><br>
 
 ### Talk <br>
 *Name(string) <br>
