@@ -62,7 +62,8 @@ User(pointer:User) <br>
 chat_status(number) <br>
 email_status(number) <br>
 debug_status(number) <br>
-Words(Array:string) <br>
+*Words(array:string) <br>
+*Event(pointer:Event) <br><br>
 
 ## Event <br><br>
 
@@ -96,6 +97,7 @@ Attachments(relation:Attachment) <br>
 *start_time(date) <br>
 *end_time(date) <br>
 Session(pointer:Session) <br>
+*Words(array:string) <br>
 *Event(pointer:Event) <br><br>
 
 ### Poster <br>
@@ -104,6 +106,7 @@ Session(pointer:Session) <br>
 *Author(pointer:Person) <br>
 *Location(pointer:Location) <br>
 Session(pointer:Session) <br>
+*Words(array:string) <br>
 *Event(pointer:Event) <br><br>
 
 ### Event <br>
@@ -112,3 +115,13 @@ start_time(date) <br>
 end_time(date) <br>
 *organizer(string) <br>
 admin(pointer:User) <br><br>
+
+### Venue <br>
+*Name(string) <br>
+*Content(string) <br>
+*Coord(geopoint) <br>
+*Photo(file:image) <br>
+*Phone(string) <br>
+*Address(string) <br>
+*Order(number) <br>
+*Event(pointer:Event) <br><br>
