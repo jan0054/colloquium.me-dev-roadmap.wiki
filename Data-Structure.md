@@ -120,7 +120,7 @@ admin(pointer:User) <br><br>
 *Name(string) <br>
 *Content(string) <br>
 *Coord(geopoint) <br>
-*Photo(file:image) <br>
+*Image(file:image) <br>
 *Phone(string) <br>
 *Address(string) <br>
 *Order(number) <br>
