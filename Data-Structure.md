@@ -1,6 +1,6 @@
 ## Social <br><br>
 ### Post <br>
-Title(string) <br>
+Name(string) <br>
 *Content(string) <br>
 *Date(date) <br>
 Image(file) <br>
