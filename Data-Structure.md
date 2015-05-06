@@ -10,7 +10,7 @@ Attachment(array:file) <br>
 *Comments(relation:Comment) <br><br>
 
 ### Comment <br>
-*Post(pointer:Post)
+*Post(pointer:Post) <br>
 Title(string) <br>
 *Content(string) <br>
 *Date(date) <br>
@@ -20,7 +20,7 @@ Title(string) <br>
 *Last_msg(string) <br>
 *Last_time(date) <br>
 *Participants(relation:User) <br>
-Title(string) <br>
+Name(string) <br>
 *Unread(array:dictionary of user-unread_num) <br><br>
 
 ### Chat <br>
