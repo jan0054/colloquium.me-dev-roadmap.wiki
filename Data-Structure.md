@@ -30,7 +30,7 @@ Name(string) <br>
 *Read(relation:User) <br><br>
 
 ### Forum <br>
-Title(string) <br>
+Name(string) <br>
 *Content(string) <br>
 *Author(pointer:User) <br>
 *Date(date) <br>
