@@ -11,7 +11,7 @@ Attachment(array:file) <br>
 
 ### Comment <br>
 *Post(pointer:Post) <br>
-Title(string) <br>
+Name(string) <br>
 *Content(string) <br>
 *Date(date) <br>
 *Author(pointer:User) <br><br>
