@@ -38,3 +38,11 @@ Below is the sample UIColor category for iOS: <br>
     {
         return [UIColor colorWithRed:245.0/255.0 green:245.0/255.0 blue:245.0/255.0 alpha:1];
     }
+    + (UIColor*) dark_accent
+    {
+        return [UIColor colorWithRed:0.0/255.0 green:121.0/255.0 blue:107.0/255.0 alpha:1];
+    }
+    + (UIColor*) light_accent
+    {
+        return [UIColor colorWithRed:178.0/255.0 green:223.0/255.0 blue:219.0/255.0 alpha:1];
+    }
