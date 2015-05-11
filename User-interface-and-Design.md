@@ -1,4 +1,14 @@
 UI/UX updates and info are posted here. <br><br>
+Color scheme. The apps use 7 primary colors in the ui, named as follows: <br>
+1. accent_color <br>
+2. primary_text <br>
+3. secondary_text <br>
+4. divider_color <br>
+5. primary_color <br>
+6. dark_primary <br>
+7. light_primary <br><br>
+
+Below is the sample UIColor category for iOS: <br>
 
     + (UIColor*) accent_color
     {
