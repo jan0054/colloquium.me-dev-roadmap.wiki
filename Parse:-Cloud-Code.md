@@ -1,5 +1,6 @@
     var _ = require("underscore");
-Search word generation for class "Poster": <br>
+
+
     Parse.Cloud.beforeSave("Poster", function(request, response) {
         var poster = request.object;
         var fn = "";
