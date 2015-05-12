@@ -124,4 +124,5 @@ admin(pointer:User) <br><br>
 *Phone(string) <br>
 *Address(string) <br>
 *Order(number) <br>
+*url(string) <br>
 *Event(pointer:Event) <br><br>
