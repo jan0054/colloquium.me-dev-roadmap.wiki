@@ -14,7 +14,7 @@
                 ins = author.get("institution");
                 var toLowerCase = function(w) { return w.toLowerCase(); };
                 var stopWords = ["the", "in", "and"]
-                var word_desc = poster.get("description").split(/\b/);
+                var word_desc = poster.get("content").split(/\b/);
                 word_desc = _.map(word_desc, toLowerCase);
                 word_desc = _.filter(word_desc, function(w) { return w.match(/^\w+$/) && ! _.contains(stopWords, w); });
                 var word_name = poster.get("name").split(/\b/);
