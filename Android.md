@@ -1,38 +1,16 @@
 Android app updates and info are posted here. <br><br>
-```
-compile 'com.parse.bolts:bolts-android:1.+'
-    compile fileTree(dir: 'libs', include: 'Parse-*.jar')
-    compile 'com.android.support:support-v13:21.0.+'
-```
-<br>
-使用者註冊流程改動for 1.5/1.7 (中央數學&台大kknn環工): <br>
-使用者註冊或登入後(新User), 如果他的email沒有跟Person配對到, 原本會出現"很抱歉你在研討會名單上, 無法使用社交功能blahblah...", 這個部分改成 "Hello, if you are an event attendee, please confirm using the button below. You can then access the social features of this app." (您好, 如果您是研討會與會人士, 請填寫基本資料後在下方使用 "我是與會者" 按鈕確認) <br>
-下面提供三個文字輸入欄位分別提供輸入first_name, last_name, institution. 按"我是與會者"之後, 先檢查這三個欄位都有填寫, 然後執行下面這個function <br><br>
-```
-        PFUser *cur_user = [PFUser currentUser];
-        NSString *email = cur_user[@"email"];
-        cur_user[@"is_person"] = @1;
-        cur_user[@"chat_status"] = @1;
-        PFObject *person = [PFObject objectWithClassName:@"Person"];
-        person[@"user"] = cur_user;
-        person[@"is_user"] = @1;
-        person[@"chat_status"] = @1;
-        person[@"email"] = email;
-        person[@"first_name"] = self.first_name_input.text;
-        person[@"last_name"] = self.last_name_input.text;
-        person[@"institution"] = self.institution_input.text;
-        //after completion, call the method to close signup view and go to user options view
-        [person saveInBackgroundWithBlock:^(BOOL succeeded, NSError *error) {
-            if (succeeded)
-            {
-                NSLog(@"new person created successfully");
-                cur_user[@"person"] = person;
-                [cur_user saveInBackground];
-                [self process_info]; //重新整理畫面, 換回與會者設定chat/email隱私權的那頁
-            }
-            else
-            {
-                NSLog(@"new person creation error");
-            }
-        }];
-```
+
+To-do: 找一個好用的side-nav (nav drawer) library <br><br>
+
+Timeline(塗鴉牆)流程與資料結構:<br>
+新增一個android studio project (不要用中央數學的去改),app id跟package name改成 com.cmenvi.app Parse的專案也換成cm_envi (已分享權限), 這個是一個環工系的會議要用.<br>
+
+資料結構主要有兩層, Post(貼文)跟Comment(回應), Post有存comments陣列(該Post回文) , Comment也有欄位是post (該回文的母帖文),所以是雙向的資料庫關聯. <br>
+Post要用的欄位：content (內文) image (附圖) author/author name (作者) 其他的目前這版沒有要用到 <br>
+Comment要用的欄位: content (內文) author/author name (作者) 其他的目前沒要用到 <br>
+
+權限控管為限Person才能新增且回文, 但User可瀏覽 <br>
+
+畫面共三個, 一個清單顯示所有貼文, 點進去貼文全文+下面清單列出回文+最底下可新增回文, 第三個是新增貼文的畫面, 可打字以及選擇新增照片/選擇現有照片. 概念圖請見下面圖片 <br>
+
+![](http://colloquium.me/wp-content/uploads/2015/05/Screen-Shot-2015-05-22-at-4.58.04-PM.png)
