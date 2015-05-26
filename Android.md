@@ -1,5 +1,5 @@
 Android app updates and info are posted here. <br><br>
-
+```
 //main palette
 
 + (UIColor*) accent_color
@@ -77,7 +77,7 @@ Android app updates and info are posted here. <br><br>
 {
     return [UIColor colorWithRed:33.0/255.0 green:33.0/255.0 blue:33.0/255.0 alpha:1];
 }
-
+```
 <br><br>
 To-do: 找一個好用的side-nav (nav drawer) library <br><br>
 
