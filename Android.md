@@ -1,6 +1,6 @@
 Android app updates and info are posted here. <br><br>
 ```
-//main palette
+//main palette for kknn 
 
 + (UIColor*) accent_color
 {
