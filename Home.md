@@ -6,8 +6,8 @@ last name (文字輸入) -> Parse-User-last_name  (必填) <br>
 institution (文字輸入) -> Parse-User-institution (非必填) <br>
 link (文字輸入) -> Parse-User-link (非必填) <br>
 email是否開放 (switch開關) -> Parse-User-email_status 0或1 (預設0) <br>
-chat是否開放 (switch開關) -> Parse-User-chat_status 0或1 (預設0) <br>
-活動推播通知(新聞)是否開放 (switch開關) -> Parse-User-event_status 0或1 (預設0) <br>
+chat是否開放 (switch開關) -> Parse-User-chat_status 0或1 (預設1) <br>
+活動推播通知(新聞)是否開放 (switch開關) -> Parse-User-event_status 0或1 (預設1) <br>
 之後可考慮做成每個活動獨立設定是否推播主辦單位通知, 但目前先統一處理 <br><br>
 
 這些欄位都會用cloud code同步寫到 Parse-Person以方便查詢
