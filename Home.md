@@ -1,5 +1,6 @@
 General updates are posted on this page, for details, visit the iOS, Android, UI, website, management and features pages.
 <br><br>
+考慮中：User下的is_person跟person(pointer)考慮廢棄, 因為cloud code不能寫User的資料...<br><br>
 新User preference設定頁面： <br>
 first name (文字輸入) -> Parse-User-first_name (必填) <br>
 last name (文字輸入) -> Parse-User-last_name  (必填) <br>
