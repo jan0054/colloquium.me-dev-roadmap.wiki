@@ -1,6 +1,8 @@
 General updates are posted on this page, for details, visit the iOS, Android, UI, website, management and features pages.
 <br><br>
-考慮中：User下的is_person跟person(pointer)考慮廢棄, 因為cloud code不能寫User的資料...<br><br>
+to-do: 有一種情況是使用者先follow了好幾個event, 之後才建立帳號去sign-up, 這時候要處理的是把手機local端的event資料存到cloud上
+<br><br>
+考慮中：User下的is_person跟person(pointer)考慮廢棄, 因為cloud code不能寫User的資料...(update: 其實可以, 有一個類似sudo的指令, 但亂用其實不太好)<br><br>
 新User preference設定頁面： <br>
 first name (文字輸入) -> Parse-User-first_name (必填) <br>
 last name (文字輸入) -> Parse-User-last_name  (必填) <br>
